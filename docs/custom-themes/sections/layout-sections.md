@@ -4,6 +4,10 @@ sidebar_position: 1
 
 # Layout Sections
 
+:::info These docs moved
+The theme docs are now on the EasyOrders developer docs, with the apps and APIs: **[https://developers-docs.easyorders.ai/themes/sections/layout-sections](https://developers-docs.easyorders.ai/themes/sections/layout-sections)**. This page is no longer updated.
+:::
+
 Layout sections define the persistent shell of your store — the header and footer that appear across multiple pages.
 
 ## Header

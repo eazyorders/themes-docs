@@ -4,6 +4,10 @@ sidebar_position: 5
 
 # Dynamic Theme Data
 
+:::info These docs moved
+The theme docs are now on the EasyOrders developer docs, with the apps and APIs: **[https://developers-docs.easyorders.ai/themes/dynamic-theme-data](https://developers-docs.easyorders.ai/themes/dynamic-theme-data)**. This page is no longer updated.
+:::
+
 Dynamic theme data lets merchants customize your theme without touching code. You define schemas — **`schema.json`** (store-wide), optional **`product-data-schema.json`** (per product), and **`section_schema`** in custom home blocks — and merchants fill values through the admin panel.
 
 ## How It Works

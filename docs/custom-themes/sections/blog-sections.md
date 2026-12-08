@@ -4,6 +4,10 @@ sidebar_position: 5
 
 # Blog Sections
 
+:::info These docs moved
+The theme docs are now on the EasyOrders developer docs, with the apps and APIs: **[https://developers-docs.easyorders.ai/themes/sections/blog-sections](https://developers-docs.easyorders.ai/themes/sections/blog-sections)**. This page is no longer updated.
+:::
+
 Blog sections render the storefront blog experience across the listing page (`/blog`) and individual article pages (`/blog/<slug>`).
 
 ---

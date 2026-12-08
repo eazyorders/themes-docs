@@ -4,6 +4,10 @@ sidebar_position: 3
 
 # Home Sections
 
+:::info These docs moved
+The theme docs are now on the EasyOrders developer docs, with the apps and APIs: **[https://developers-docs.easyorders.ai/themes/sections/home-sections](https://developers-docs.easyorders.ai/themes/sections/home-sections)**. This page is no longer updated.
+:::
+
 Home sections render on the store's homepage. They display the hero slider, category navigation, and product collections in different layouts.
 
 ---

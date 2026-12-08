@@ -4,6 +4,10 @@ sidebar_position: 2
 
 # CLI Development
 
+:::info These docs moved
+The theme docs are now on the EasyOrders developer docs, with the apps and APIs: **[https://developers-docs.easyorders.ai/themes/cli-development](https://developers-docs.easyorders.ai/themes/cli-development)**. This page is no longer updated.
+:::
+
 The **Easy Orders CLI** (`easyorders`) lets you scaffold a theme project, run a local dev server, and preview Liquid/CSS/JS changes on a **live store** in real time — without uploading the theme on every edit.
 
 Install globally:
@@ -12,10 +16,12 @@ Install globally:
 npm install -g easyorders
 ```
 
+Every command works as `easyorders` or its short name `eo`. Versions before 0.2.0 used `easyorders create <name>` and `easyorders start`; they still work.
+
 ## Create a theme project
 
 ```bash
-easyorders create my-theme
+easyorders theme create my-theme
 ```
 
 This creates `my-theme/` with a `theme/` folder and a minimal `package.json`. The dev server ships inside the CLI package — you only edit files under `theme/`.
@@ -24,7 +30,7 @@ This creates `my-theme/` with a `theme/` folder and a minimal `package.json`. Th
 
 ```bash
 cd my-theme
-easyorders start
+easyorders theme dev
 ```
 
 The CLI will:
@@ -34,10 +40,10 @@ The CLI will:
 3. Start a local Express server on port `4000` (configurable)
 4. Open a **Cloudflare tunnel** so the storefront can load your local theme
 
-You can also pass the subdomain non-interactively:
+To skip the question, set `STORE_NAME`, in `.env` or in the shell:
 
 ```bash
-easyorders start --store_name sand
+STORE_NAME=sand easyorders theme dev
 ```
 
 ### Authentication flow
@@ -47,7 +53,7 @@ easyorders start --store_name sand
 3. Approve the request in the seller dashboard (pick the correct store if prompted).
 4. The CLI polls until the token is approved, then saves credentials to `.cli-tokens.json` in the project root.
 
-To force re-authentication, delete `.cli-tokens.json` and run `easyorders start` again.
+To force re-authentication, delete `.cli-tokens.json` and run `easyorders theme dev` again.
 
 ### How live preview works
 
@@ -107,11 +113,10 @@ Set these in a `.env` file at the **theme project root** (or export them):
 | `FRONTEND_BASE_URL` | Seller dashboard URL for approval    | `https://app.easy-orders.net` |
 | `STORE_DOMAIN`      | Domain used to build the store URL   | `myeasyorders.com` |
 | `STORE_NAME`        | Skip the subdomain prompt on start   | — |
-| `THEME_DIR`         | Path to the `theme/` folder          | `./theme` |
 
 ## Interactive mode
 
-Running `easyorders` with no subcommand opens a menu to create a project or start the dev server.
+Running `easyorders` with no command opens a menu to create a theme, preview one, or create an app.
 
 ## What's next
 

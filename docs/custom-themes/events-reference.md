@@ -4,6 +4,10 @@ sidebar_position: 7
 
 # Events & Data Attributes
 
+:::info These docs moved
+The theme docs are now on the EasyOrders developer docs, with the apps and APIs: **[https://developers-docs.easyorders.ai/themes/events-reference](https://developers-docs.easyorders.ai/themes/events-reference)**. This page is no longer updated.
+:::
+
 Custom themes communicate with the storefront through **bubbling `CustomEvents`**.
 
 ---

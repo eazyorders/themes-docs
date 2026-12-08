@@ -4,12 +4,16 @@ sidebar_position: 1
 
 # Getting Started
 
+:::info These docs moved
+The theme docs are now on the EasyOrders developer docs, with the apps and APIs: **[https://developers-docs.easyorders.ai/themes/getting-started](https://developers-docs.easyorders.ai/themes/getting-started)**. This page is no longer updated.
+:::
+
 Custom themes give you full control over the storefront by writing **Liquid templates**, **CSS**, and **JavaScript** from scratch. Unlike CSS-only themes that override an existing skeleton, a custom theme defines every visual section independently.
 
 ## How It Works
 
 1. You write `.liquid` section files, optional `home-sections/` blocks, a `style.css`, a `script.js`, `schema.json`, and optionally `product-data-schema.json`.
-2. You develop locally with the [**Easy Orders CLI**](./cli-development) (`easyorders create` / `easyorders start`) or upload through the **admin panel** (folder or individual files).
+2. You develop locally with the [**Easy Orders CLI**](./cli-development) (`easyorders theme create` / `easyorders theme dev`) or upload through the **admin panel** (folder or individual files).
 3. The storefront renders each section using **LiquidJS**, injecting store data (products, categories, merchant settings) as template variables.
 4. Your CSS and JS are loaded globally on every page.
 
@@ -109,7 +113,7 @@ Each section can also be edited individually through the built-in code editor in
 
 ## Quick Start
 
-1. **Scaffold with the CLI** — `easyorders create my-theme` then `easyorders start` for live preview on your dev store (see [CLI development](./cli-development)).
+1. **Scaffold with the CLI** — `easyorders theme create my-theme` then `easyorders theme dev` for live preview on your dev store (see [CLI development](./cli-development)).
 2. **Edit the Liquid templates** — each section receives specific variables (documented under [Layout sections](./sections/layout-sections) and [Product sections](./sections/product-sections)).
 3. **Write your CSS** — use [palette CSS variables](./palette) for merchant-configurable colors.
 4. **Define your schemas** — `schema.json` for global [dynamic settings](./dynamic-theme-data) and optional `product-data-schema.json` for [per-product settings](./dynamic-theme-data#per-product-theme-data-product_theme_data).
