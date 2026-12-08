@@ -4,6 +4,10 @@ sidebar_position: 4
 
 # Utility Sections
 
+:::info These docs moved
+The theme docs are now on the EasyOrders developer docs, with the apps and APIs: **[https://developers-docs.easyorders.ai/themes/sections/utility-sections](https://developers-docs.easyorders.ai/themes/sections/utility-sections)**. This page is no longer updated.
+:::
+
 Utility sections provide social proof widgets (fake visitor counts, stock indicators, countdown timers) and special-purpose pages (thank-you and order invoice).
 
 ---

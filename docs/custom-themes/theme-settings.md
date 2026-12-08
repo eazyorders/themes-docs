@@ -4,6 +4,10 @@ sidebar_position: 3
 
 # Theme Settings
 
+:::info These docs moved
+The theme docs are now on the EasyOrders developer docs, with the apps and APIs: **[https://developers-docs.easyorders.ai/themes/theme-settings](https://developers-docs.easyorders.ai/themes/theme-settings)**. This page is no longer updated.
+:::
+
 Beyond `schema.json` (global `theme_data`), custom themes support **structured store settings** that control the header, footer, announcement bar, and [palette](./palette) colors. Merchants edit these in the **Home Builder → Theme settings** panel. Theme authors preview them locally via `config.json` in the CLI `theme/` folder.
 
 ## Two layers of customization

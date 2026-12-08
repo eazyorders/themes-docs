@@ -4,6 +4,10 @@ sidebar_position: 2
 
 # Product Sections
 
+:::info These docs moved
+The theme docs are now on the EasyOrders developer docs, with the apps and APIs: **[https://developers-docs.easyorders.ai/themes/sections/product-sections](https://developers-docs.easyorders.ai/themes/sections/product-sections)**. This page is no longer updated.
+:::
+
 Product sections render on the product detail page. They include breadcrumbs, the image gallery, product information, description, reviews, and the sticky buy button.
 
 ---

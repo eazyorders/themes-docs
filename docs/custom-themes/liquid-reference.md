@@ -4,6 +4,10 @@ sidebar_position: 6
 
 # Liquid Reference
 
+:::info These docs moved
+The theme docs are now on the EasyOrders developer docs, with the apps and APIs: **[https://developers-docs.easyorders.ai/themes/liquid-reference](https://developers-docs.easyorders.ai/themes/liquid-reference)**. This page is no longer updated.
+:::
+
 EasyOrders custom themes use [LiquidJS](https://liquidjs.com/) — a JavaScript implementation of the Liquid template language. Each section file (`.liquid`) is a Liquid template that gets rendered with store data injected as variables.
 
 ## Template Syntax

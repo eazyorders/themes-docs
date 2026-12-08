@@ -5,6 +5,10 @@ sidebar_label: Palette
 
 # Palette
 
+:::info These docs moved
+The theme docs are now on the EasyOrders developer docs, with the apps and APIs: **[https://developers-docs.easyorders.ai/themes/palette](https://developers-docs.easyorders.ai/themes/palette)**. This page is no longer updated.
+:::
+
 The storefront injects **22 merchant-configurable colors** as **CSS custom properties** on `:root`. Use these variables in your `style.css` so merchants can change colors from the admin panel without editing your theme files.
 
 ## CSS variables
